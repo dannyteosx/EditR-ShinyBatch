@@ -3,6 +3,7 @@
 Run [EditR](https://github.com/MoriarityLab/EditR) on a whole folder (and subfolders) of Sanger `.ab1` files at once, view the results in a Shiny web page, and save them to Excel.
 
 This is an unofficial add-on. EditR was written by the Moriarity Lab; please cite their paper (below) if you use the results.
+**AI disclosure:** the code in `editr_batch_app.R` was written almost entirely by AI (Claude, by Anthropic), building on EditR's original code. It has been checked only informally (see [Checking results](#checking-results)). Verify important results with the original EditR app.
 
 ## What was changed
 
