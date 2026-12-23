@@ -1,5 +1,7 @@
 # =====================================================================
 # EditR batch app
+# Written almost entirely by AI (Claude, by Anthropic), building on EditR's
+# code. Not formally validated.
 # A web page like EditR, but for every .ab1 file in a folder and all of
 # its subfolders. Also saves one Excel workbook in each folder.
 #
