@@ -3,6 +3,7 @@
 Run [EditR](https://github.com/MoriarityLab/EditR) on a whole folder (and subfolders) of Sanger `.ab1` files at once, view the results in a Shiny web page, and save them to Excel.
 
 This is an unofficial add-on. EditR was written by the Moriarity Lab; please cite their paper (below) if you use the results.
+
 **AI disclosure:** the code in `editr_batch_app.R` was written almost entirely by AI (Claude, by Anthropic), building on EditR's original code. It has been checked only informally (see [Checking results](#checking-results)). Verify important results with the original EditR app.
 
 ## What was changed
@@ -18,8 +19,12 @@ The original app analyses one file at a time. `editr_batch_app.R` is a new Shiny
   - One Excel workbook per folder, with the spacer in its name
   - Optional per-file spacers and trimming through `guides.csv`
   - `OK`, `CHECK` and `FAILED` flags
-- **NOTE:**
-  -- **Where to find the plots:** the results table lists only significant edits. Open the **One file** tab for the chromatogram and the percentage of every base across the spacer. The chromatogram has no base letters or double-peak highlighting. 
+**Where to find the plots:** the results table lists only significant edits. Open the **One file** tab for the chromatogram and the percentage of every base across the spacer. The chromatogram has no base letters or double-peak highlighting. 
+
+##Screenshots
+
+<img width="867" height="831" alt="edit r fail revcom" src="https://github.com/user-attachments/assets/39e2b203-c147-47c0-8406-d76eee132cdc" />
+<img width="1002" height="859" alt="editR success" src="https://github.com/user-attachments/assets/a54415bd-b291-4260-9e89-8032817d2efa" />
 
 ## Setup
 
@@ -43,8 +48,6 @@ BiocManager::install(c("sangerseqR", "Biostrings"))
 The app runs on your own computer, so it can read your local folders.
 
 ## Output
-<img width="867" height="831" alt="edit r fail revcom" src="https://github.com/user-attachments/assets/39e2b203-c147-47c0-8406-d76eee132cdc" />
-<img width="1002" height="859" alt="editR success" src="https://github.com/user-attachments/assets/a54415bd-b291-4260-9e89-8032817d2efa" />
 
 Each folder that directly contains `.ab1` files gets its own workbook, named `<folder>_<spacer>_results.xlsx`. Running another spacer makes a new file. Running the same spacer again overwrites the earlier one (if it is open in Excel, a timestamped copy is saved).
 
