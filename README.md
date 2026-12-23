@@ -42,6 +42,8 @@ BiocManager::install(c("sangerseqR", "Biostrings"))
 The app runs on your own computer, so it can read your local folders.
 
 ## Output
+<img width="867" height="831" alt="edit r fail revcom" src="https://github.com/user-attachments/assets/39e2b203-c147-47c0-8406-d76eee132cdc" />
+<img width="1002" height="859" alt="editR success" src="https://github.com/user-attachments/assets/a54415bd-b291-4260-9e89-8032817d2efa" />
 
 Each folder that directly contains `.ab1` files gets its own workbook, named `<folder>_<spacer>_results.xlsx`. Running another spacer makes a new file. Running the same spacer again overwrites the earlier one (if it is open in Excel, a timestamped copy is saved).
 
