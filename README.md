@@ -21,7 +21,7 @@ The original app analyses one file at a time. `editr_batch_app.R` is a new Shiny
   - `OK`, `CHECK` and `FAILED` flags
 **Where to find the plots:** the results table lists only significant edits. Open the **One file** tab for the chromatogram and the percentage of every base across the spacer. The chromatogram has no base letters or double-peak highlighting. 
 
-##Screenshots
+## Screenshots
 
 <img width="867" height="831" alt="edit r fail revcom" src="https://github.com/user-attachments/assets/39e2b203-c147-47c0-8406-d76eee132cdc" />
 <img width="1002" height="859" alt="editR success" src="https://github.com/user-attachments/assets/a54415bd-b291-4260-9e89-8032817d2efa" />
