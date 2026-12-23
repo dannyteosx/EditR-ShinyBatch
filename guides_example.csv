@@ -1,0 +1,3 @@
+file,spacer,revcomp,trim5,trim3
+sample_A.ab1,CACTGGAATGACACACGCCC,FALSE,,
+sample_B.ab1,AGCCGGCTGGCTGCAGGCGT,FALSE,20,318
